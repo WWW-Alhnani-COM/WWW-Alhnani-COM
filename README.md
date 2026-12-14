@@ -1,190 +1,270 @@
-<!-- Profile README | Muhammad Al-Hanani -->
+<!--
+  Muhammad Al-Hanani | GitHub Profile
+  Black & Gold Executive Edition
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:075985,100:38BDF8&height=190&section=header&text=محمد%20الحناني&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer&descAlignY=60&descSize=18" alt="محمد الحناني — مهندس برمجيات"/>
-
-<p>
-  <a href="https://alhanani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-زيارة%20المعرض-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/muhammad-al-hanani-5a5a50373"><img src="https://img.shields.io/badge/LinkedIn-الملف%20المهني-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:Muhammadalhnani2004@gmail.com"><img src="https://img.shields.io/badge/Email-تواصل%20معي-BB3A3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/WWW-Alhnani-COM"><img src="https://img.shields.io/badge/GitHub-المشاريع-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Cairo&weight=600&size=22&pause=1500&color=0284C7&center=true&vCenter=true&width=700&lines=أبني+حلولاً+رقمية+عملية;من+الفكرة+إلى+التطبيق;Web+%7C+Backend+%7C+Cloud+%7C+DevOps" alt="التخصصات"/>
-
-</div>
-
----
-
-## نبذة عني
-
-<div dir="rtl" align="right">
-
-أنا **محمد الحناني**، مهندس برمجيات ومطور Full Stack، أركز على بناء تطبيقات ويب وأنظمة أعمال وحلول رقمية تجمع بين تجربة المستخدم الجيدة، والبنية الخلفية المنظمة، وقابلية التوسع.
-
-- **التعليم:** بكالوريوس تكنولوجيا المعلومات، جامعة GIC — صنعاء، 2022.
-- **الإنجاز الأكاديمي:** المركز الأول على مستوى الكلية في مشروع التخرج.
-- **مجالات العمل:** تطبيقات الويب، الأنظمة الخلفية، واجهات API، قواعد البيانات، وتطبيقات الجوال.
-- **منهجية العمل:** كتابة كود قابل للصيانة، اختيار التقنية المناسبة، والاهتمام بالأداء والأمان.
-
-</div>
-
-## مجالات التخصص
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-**01 · Frontend Development**
-
-واجهات حديثة ومتجاوبة باستخدام React وAngular وTypeScript، مع الاهتمام بالتفاصيل وتجربة المستخدم.
-
-    </td>
-    <td width="50%" valign="top">
-
-**02 · Backend & APIs**
-
-خدمات خلفية وواجهات REST وأنظمة مترابطة باستخدام .NET وNode.js وLaravel.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-**03 · Databases & Architecture**
-
-تصميم قواعد البيانات والعمل مع SQL وNoSQL، وبناء حلول تعتمد على Microservices عند الحاجة.
-
-    </td>
-    <td width="50%" valign="top">
-
-**04 · Cloud & DevOps**
-
-الحاويات والنشر الآلي وأدوات التشغيل باستخدام Docker وKubernetes وCI/CD وخدمات السحابة.
-
-    </td>
-  </tr>
-</table>
-
-## التقنيات
-
-<p align="center"><strong>Languages</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,php,js,ts,dart,java,python" alt="C#, PHP, JavaScript, TypeScript, Dart, Java, Python"/>
-</p>
-
-<p align="center"><strong>Frontend</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,html,css,bootstrap,tailwind" alt="React, Angular, HTML, CSS, Bootstrap, Tailwind"/>
-</p>
-
-<p align="center"><strong>Backend & Data</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,laravel,express,postgres,mongodb,mysql,redis,firebase" alt=".NET, Node.js, Laravel, Express, PostgreSQL, MongoDB, MySQL, Redis, Firebase"/>
-</p>
-
-<p align="center"><strong>Cloud, DevOps & Tools</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,jenkins,githubactions,git,github,postman,swagger,vercel,vscode,visualstudio" alt="Docker, Kubernetes, AWS, Azure, Jenkins, GitHub Actions, Git, GitHub, Postman, Swagger, Vercel, VS Code, Visual Studio"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Microservices-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/APIs-REST%20%7C%20GraphQL-2563EB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Messaging-RabbitMQ%20%7C%20Kafka-EA580C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Security-OAuth%202.0%20%7C%20JWT-7C3AED?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Realtime-WebSockets-334155?style=flat-square"/>
-</p>
-
----
-
-## مشاريع مختارة
-
-<div dir="rtl" align="right">
-
-| المشروع | نبذة | التقنيات | الرابط |
-|:--|:--|:--|:--:|
-| **Midad** | منصة عقارية سعودية | .NET Core · SQL Server · Azure · Angular | [استعراض ↗](https://midad2-pi.vercel.app) |
-| **Episys** | نظام إدارة المطاعم والمقاهي | .NET Core · MongoDB · Redis · RabbitMQ · Docker · Kubernetes | [استعراض ↗](https://episys.vercel.app) |
-| **YemenFleet** | منصة إدارة أسطول المركبات | React · Node.js · MongoDB · WebSockets · Google Maps API | [استعراض ↗](https://www.YemenFleet.com) |
-| **Web Islamy** | منصة إسلامية تعتمد على واجهات القرآن والحديث | JavaScript · APIs | [استعراض ↗](https://islamy-web.vercel.app) |
-| **ترين إي** | منصة تعليمية للأطفال والشباب | Laravel · MySQL · Bootstrap · JavaScript | [استعراض ↗](https://etrain-nine.vercel.app) |
-| **ACCMA** | حلول محاسبية سحابية | .NET Core · PostgreSQL · Microservices · OAuth 2.0 | — |
-| **Wear Grofit** | متجر إلكتروني للأزياء الرياضية | React · Node.js · MongoDB · Express | — |
-| **Academy ZealEra** | منصة تعليمية | .NET Core · PostgreSQL · Redis · Angular | — |
-
-</div>
-
-## GitHub في أرقام
-
-<div align="center">
-
-<a href="https://github.com/WWW-Alhnani-COM">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WWW-Alhnani-COM&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&locale=ar" alt="إحصائيات GitHub"/>
-</a>
-<a href="https://github.com/WWW-Alhnani-COM">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WWW-Alhnani-COM&layout=compact&hide_border=true&theme=tokyonight&locale=ar" alt="اللغات الأكثر استخدامًا"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,48:17130C,100:302414&height=260&section=header&text=MUHAMMAD%20AL-HANANI&fontSize=48&fontColor=D6B56D&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20%7C%20PRODUCT%20BUILDER&descAlignY=61&descSize=13&descColor=E8DFC9" alt="Muhammad Al-Hanani — Software Engineer"/>
 
 <br/>
 
+<a href="https://al-hnani.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-17130C?style=for-the-badge&logo=vercel&logoColor=D6B56D" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhammad-al-hanani-5a5a50373"><img src="https://img.shields.io/badge/LINKEDIN-17130C?style=for-the-badge&logo=linkedin&logoColor=D6B56D" alt="LinkedIn"/></a>
+<a href="mailto:Muhammadalhnani2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-17130C?style=for-the-badge&logo=gmail&logoColor=D6B56D" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&pause=1800&color=D6B56D&center=true&vCenter=true&width=760&lines=Designing+and+building+real-world+software;From+product+thinking+to+production;Web+Platforms+%7C+Business+Systems+%7C+Cloud" alt="Engineering focus"/>
+
+<br/><br/>
+
+<sub>THINK CLEARLY · BUILD RELIABLY · SHIP WITH PURPOSE</sub>
+
+<br/><br/>
+
+<sub>أحوّل المتطلبات والأفكار إلى منتجات رقمية عملية، بهندسة واضحة وتنفيذ قابل للتطوير.</sub>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+## من أنا
+
+أنا **محمد الحناني**، مهندس برمجيات ومطور Full Stack، أعمل على تصميم وتطوير منصات الويب وأنظمة الأعمال والتطبيقات الرقمية. أهتم ببناء منتجات تحل احتياجات فعلية، وليس مجرد واجهات؛ لذلك أوازن بين تجربة المستخدم، منطق الأعمال، تصميم البيانات، جودة الكود، ومتطلبات التشغيل.
+
+أشارك في مراحل تطوير المنتج من فهم المشكلة وتحليل المتطلبات، إلى اختيار المعمارية المناسبة، وتنفيذ الواجهات والخدمات الخلفية، وربط الأنظمة، ثم الاختبار والنشر والتحسين.
+
+</div>
+
+## About
+
+I’m a **Full-Stack Software Engineer** focused on building web platforms, business applications, and practical digital products. I care about the complete engineering process: understanding the problem, shaping the solution, designing maintainable systems, delivering reliable software, and improving it through iteration.
+
+My approach combines product awareness with hands-on engineering across frontend, backend, databases, integrations, and deployment.
+
+---
+
+## Engineering Principles
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 — Product-minded Engineering
+
+Start with the user, business workflow, and the problem being solved. Turn requirements into clear, usable product experiences.
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — Maintainable Architecture
+
+Prefer clear boundaries, consistent conventions, understandable code, and architecture that fits the actual scale of the product.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 — Data & Integration
+
+Design reliable data models and APIs. Treat authentication, validation, transactions, and integrations as core parts of the system.
+
+</td>
+<td width="50%" valign="top">
+
+### 04 — Delivery & Ownership
+
+Work beyond implementation: testing, version control, deployment, troubleshooting, documentation, and continuous improvement.
+
+</td>
+</tr>
+</table>
+
+## Technical Toolkit
+
+<details open>
+<summary><strong>Languages & Core Development</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=cs,ts,js,php,python,java,dart" alt="C sharp, TypeScript, JavaScript, PHP, Python, Java, Dart"/>
+</details>
+
+<details open>
+<summary><strong>Frontend & Mobile</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,html,css,tailwind,bootstrap,flutter" alt="React, Next.js, Angular, HTML, CSS, Tailwind, Bootstrap, Flutter"/>
+</details>
+
+<details open>
+<summary><strong>Backend & APIs</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,laravel" alt=".NET, Node.js, Express, Laravel"/>
+<br/><br/>
+ASP.NET Core · REST APIs · Authentication · Business Logic · Service Integration
+</details>
+
+<details open>
+<summary><strong>Databases & Infrastructure</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase,supabase,docker,kubernetes,aws,azure,githubactions,git,postman" alt="PostgreSQL, MongoDB, MySQL, Redis, Firebase, Supabase, Docker, Kubernetes, AWS, Azure, GitHub Actions, Git, Postman"/>
+</details>
+
+<details>
+<summary><strong>Engineering Practices</strong></summary>
+<br/>
+
+- Relational and document data modeling
+- API design, validation, and integration
+- Responsive interfaces and reusable components
+- Authentication and role-based workflows
+- Containerization and deployment pipelines
+- Git-based collaboration, pull requests, and code review
+- Debugging, documentation, and maintainability
+
+</details>
+
+---
+
+## Selected Projects
+
+A selection of products and engineering work across logistics, commerce, business operations, and digital platforms.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### KADER LOGISTICS
+
+**Logistics & Shipping Platform**
+
+A bilingual logistics company website experience designed around service discovery, customer paths, shipment-related information, and quote requests.
+
+[Live website](https://nawqil-logistics.onrender.com/) · [Source code](https://github.com/WWW-Alhnani-COM/KADER-LOGISTICS)
+
+</td>
+<td width="50%" valign="top">
+
+### WEBORA
+
+**E-commerce Platform**
+
+A commerce platform combining a storefront and administration workflows for products, categories, orders, and service offerings.
+
+[Live storefront](https://webora-storefront.onrender.com/) · [Source code](https://github.com/WWW-Alhnani-COM/WEBORA)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sport Store
+
+**Retail E-commerce**
+
+A sports retail storefront project with product discovery, catalog organization, and an administration experience.
+
+[Live website](https://sport-store-web.onrender.com/) · [Source code](https://github.com/WWW-Alhnani-COM/sport-store)
+
+</td>
+<td width="50%" valign="top">
+
+### Aura Store
+
+**Digital Product Catalog**
+
+A retail catalog experience built around product presentation, store identity, and direct customer contact through WhatsApp.
+
+[Source code](https://github.com/WWW-Alhnani-COM/-Aura-Store)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Badaaty X
+
+**Trade & Inventory Management**
+
+A business software concept for wholesale, retail, purchasing, inventory, branches, and accounting workflows, shaped through requirements and system design.
+
+</td>
+<td width="50%" valign="top">
+
+### Business & Enterprise Systems
+
+**ERP · Accounting · HR · CRM**
+
+Experience across business-focused systems and operational workflows, including data management, administrative processes, and integrated web applications.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/WWW-Alhnani-COM?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-17130C?style=for-the-badge&logo=github&logoColor=D6B56D" alt="Explore all repositories"/></a>
+<a href="https://al-hnani.vercel.app/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-17130C?style=for-the-badge&logo=vercel&logoColor=D6B56D" alt="View portfolio"/></a>
+
+</div>
+
+---
+
+## GitHub Overview
+
+<div align="center">
+
 <a href="https://github.com/WWW-Alhnani-COM">
-  <img width="70%" src="https://streak-stats.demolab.com?user=WWW-Alhnani-COM&theme=tokyonight&hide_border=true&locale=ar" alt="سجل النشاط على GitHub"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=WWW-Alhnani-COM&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D6B56D&icon_color=D6B56D&text_color=E8DFC9&rank_icon=github" alt="GitHub profile statistics"/>
+</a>
+<a href="https://github.com/WWW-Alhnani-COM">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WWW-Alhnani-COM&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D6B56D&text_color=E8DFC9" alt="Most used programming languages"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img width="90%" src="https://trophy.ryglcloud.net/?username=WWW-Alhnani-COM&theme=tokyonight&no-frame=true&column=4" alt="إنجازات GitHub"/>
-</a>
-
-<br/><br/>
-
-<a href="https://user-badge.committers.top/yemen_public/WWW-Alhnani-COM">
-  <img src="https://user-badge.committers.top/yemen_public/WWW-Alhnani-COM.svg" alt="شارة المساهمين في اليمن"/>
+<a href="https://github.com/WWW-Alhnani-COM">
+<img width="80%" src="https://streak-stats.demolab.com?user=WWW-Alhnani-COM&hide_border=true&background=0D0D0D&ring=D6B56D&fire=D6B56D&currStreakLabel=D6B56D&sideLabels=E8DFC9&dates=9A927F" alt="GitHub contribution streak"/>
 </a>
 
 </div>
 
 ---
 
-## التعليم والتطوير المهني
+## Education
 
 <div dir="rtl" align="right">
 
 **بكالوريوس تكنولوجيا المعلومات**  
 جامعة GIC · صنعاء، اليمن · 2022
 
-**دورات تقنية**
-- Kubernetes & Docker Bootcamp — Udemy
-- Complete Guide: .NET Core Microservices — Udemy
-- PostgreSQL Course — Udemy
-- Complete Guide: Node.js & React.js — Udemy
-- Complete Guide: Angular — Udemy
-- AWS Certified Cloud Practitioner — قيد التحضير
+**الإنجاز الأكاديمي**  
+المركز الأول على مستوى الكلية في مشروع التخرج.
 
 </div>
 
-## تواصل معي
+## Let’s Build Something Useful
 
 <div align="center">
 
-هل تعمل على فكرة أو مشروع تقني؟ يسعدني التواصل لمناقشة المتطلبات والحلول المناسبة.
+**Open to engineering conversations, product collaboration, and challenging software problems.**
 
-<p>
-  <a href="mailto:Muhammadalhnani2004@gmail.com"><img src="https://img.shields.io/badge/Email-راسلني-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="tel:+967774218060"><img src="https://img.shields.io/badge/Phone-اتصال%20مباشر-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/></a>
-  <a href="https://linkedin.com/in/muhammad-al-hanani-5a5a50373"><img src="https://img.shields.io/badge/LinkedIn-تواصل%20مهني-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.facebook.com/profile.php?id=100072132612398"><img src="https://img.shields.io/badge/Facebook-تابعني-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-</p>
-
-<a href="https://github.com/WWW-Alhnani-COM">
-  <img src="https://komarev.com/ghpvc/?username=WWW-Alhnani-COM&style=flat-square&color=0284C7&label=Profile%20Views" alt="Profile views"/>
-</a>
+**للتواصل حول تطوير المنتجات الرقمية، الأنظمة، أو التعاون التقني:**
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,55:075985,100:0F172A&height=100&section=footer" alt=""/>
+<a href="mailto:Muhammadalhnani2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D6B56D?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email"/></a>
+<a href="https://linkedin.com/in/muhammad-al-hanani-5a5a50373"><img src="https://img.shields.io/badge/LINKEDIN-17130C?style=for-the-badge&logo=linkedin&logoColor=D6B56D" alt="LinkedIn"/></a>
+<a href="https://al-hnani.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-17130C?style=for-the-badge&logo=vercel&logoColor=D6B56D" alt="Portfolio"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=WWW-Alhnani-COM&style=flat-square&color=D6B56D&label=PROFILE+VIEWS" alt="Profile views"/>
+
+<br/><br/>
+
+<sub>MUHAMMAD AL-HANANI · SOFTWARE ENGINEERING</sub>
 
 </div>
