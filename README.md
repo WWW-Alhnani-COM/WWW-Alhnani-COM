@@ -92,7 +92,6 @@
 | [ShoeFactory ERP](https://github.com/WWW-Alhnani-COM/ShoeFactory-ERP) | نظام لإدارة مصنع الأحذية، أوامر التشغيل، مراحل التصنيع، العمال والأجور، BOM، والمخازن والتحويلات. | Manufacturing workflows · Inventory · Database transactions |
 | [Invoice Payment System](https://github.com/WWW-Alhnani-COM/invoice-payment-system) | تطبيق لإدارة الفواتير وروابط الدفع، مع جلسات إدارية آمنة والتحقق من Webhooks وتسوية الدفع. | Next.js · TypeScript · Prisma · PostgreSQL |
 | [WEBORA](https://github.com/WWW-Alhnani-COM/WEBORA) | منصة للتجارة الرقمية تجمع المنتجات الرقمية والخدمات البرمجية وحلول الاستضافة. | E-commerce · Digital services · Store administration |
-| [PowerSiment](https://github.com/WWW-Alhnani-COM/PowerSiment) | مستودع مرتبط بأعمال نظام PowerSiment؛ تفاصيل النسخة الإنتاجية تُراجع في المستودع المخصص عند توفره. | Business software |
 
 ### E-Commerce & Digital Products
 
