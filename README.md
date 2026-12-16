@@ -100,6 +100,8 @@
 | [VELORA Store](https://github.com/WWW-Alhnani-COM/VELORA-STORE) | متجر عطور ثنائي اللغة بهوية فاخرة، كتالوج متصل بواجهة API وسلة ومفضلة وحسابات. | Next.js · React · TypeScript · ASP.NET Core · PostgreSQL |
 | [SPORT STORE](https://github.com/WWW-Alhnani-COM/sport-store) | منصة تجارة رياضية عالمية بواجهة Next.js وواجهة API مستقلة وبنية بيانات PostgreSQL. | Next.js · TypeScript · ASP.NET Core · PostgreSQL |
 | [GHAZAL](https://github.com/WWW-Alhnani-COM/ghazal.store) | متجر للهدايا الشخصية والورد والتطريز، مع تصنيفات ومنتجات ومفضلة وسلة وتجربة عربية متجاوبة. | React · TypeScript · Vite · Framer Motion |
+| [AURA Store](https://github.com/WWW-Alhnani-COM/-Aura-Store) | كتالوج منتجات عربي RTL، يعتمد على تسليم الطلب عبر WhatsApp؛ الواجهة الحالية Frontend فقط. | React / Web UI · RTL · WhatsApp handoff |
+| [LAJEEN Store](https://github.com/WWW-Alhnani-COM/lajeen.store) | نموذج واجهات أولي لمتجر إلكتروني عربي، دون Backend أو قاعدة بيانات أو دفع في النسخة الموثقة. | Frontend prototype |
 | [Alebdaa Store](https://github.com/WWW-Alhnani-COM/alebdaa.store) | متجر عربي للعبايات مع تصنيفات المنتجات وطلبات WhatsApp وتصميم RTL. | Responsive Web · RTL · E-commerce |
 | [Velora Abaya](https://github.com/WWW-Alhnani-COM/velora-abaya-store) | تجربة متجر عبايات بهوية سوداء وذهبية وعاجية. | Next.js · TypeScript |
 
@@ -120,6 +122,7 @@
 |:--|:--|:--|
 | [KADER Logistics / NAWQIL](https://github.com/WWW-Alhnani-COM/KADER-LOGISTICS) | موقع مؤسسي لخدمات الشحن والخدمات اللوجستية للأفراد والشركات، مع واجهة طلب عرض سعر وتجهيز واجهة تتبع. | Next.js · React · TypeScript · Tailwind CSS |
 | [Leader Juice](https://github.com/WWW-Alhnani-COM/Leader) | تجربة تسويقية تفاعلية لمنتج عصائر، تعتمد على Scrollytelling وتحريك Canvas متزامن مع التمرير. | Next.js · TypeScript · Canvas · Framer Motion |
+| [Al-Hnani Software](https://github.com/WWW-Alhnani-COM/al-hnani-software) | الموقع الرسمي لشركة الحناني للبرمجيات. | Next.js · TypeScript · Tailwind CSS · Framer Motion |
 
 ## Additional Project Areas | مجالات أعمال أخرى
 
